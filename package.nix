@@ -7,20 +7,20 @@
 
 let
   pname = "oh-my-pi";
-  version = "19.9.0";
+  version = "19.9.2";
 
   sources = {
     x86_64-linux = {
       asset = "omp-linux-x64";
-      hash = "sha256-Vn6PrvSXYRJeisbg5sArKZwso42daW8VHRMNpNV30UI=";
+      hash = "sha256-c2GQBwJ1pJgNJ+WV/2PLajleTuk4+NKrZN/wlQcIgB8=";
     };
     aarch64-linux = {
       asset = "omp-linux-arm64";
-      hash = "sha256-f93wr9JEgy5TILQAfABGTdVkjxshdXkFgWMAbsVUhSQ=";
+      hash = "sha256-wbGNB5YieraWBLMJ/bcdkskPyvtjQhVjbqNAV+grWZY=";
     };
     aarch64-darwin = {
       asset = "omp-darwin-arm64";
-      hash = "sha256-bg9W14CBrt0mnp/oD6LiG4cpyaF1sh66MHHbT/jEUes=";
+      hash = "sha256-Wbn6NPgiba24P2mJdIq8bw5j3Zbi/O1jyVj2oCcMzGU=";
     };
   };
 
